@@ -6,8 +6,8 @@ __pycache__/
 # Environment / secrets
 .env
 
-# Model artifacts (large binary files)
-*.pkl
+# Model artifacts — committed because they're small (<3 MB total)
+# If models grow past 100 MB, switch to Git LFS: git lfs track "*.pkl"
 
 # Virtual environments
 venv/

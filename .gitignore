@@ -151,7 +151,7 @@ ehthumbs.db
 Thumbs.db
 
 # Model checkpoints / large weights
-*.pkl
+# *.pkl  — un-ignored: MediCare AI models are <3 MB total
 *.h5
 *.model
 *.pt
