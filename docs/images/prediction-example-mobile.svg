@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="540" height="755" viewBox="0 0 540 755" role="img" aria-labelledby="title desc">
+  <title id="title">MediCare AI · From an example form to five ranked scores</title>
+  <desc id="desc">Fictional input with age 60, female, fever, cough and fatigue, no breathing difficulty, normal blood pressure and cholesterol. The 100-tree random forest gives Other 66%, Osteoporosis 17%, Diabetes 14%, Bronchitis 1% and Hypertension 1%. This is a software demonstration.</desc>
+  <defs>
+    <linearGradient id="night" x1="0" y1="0" x2="1" y2="0.65">
+      <stop stop-color="#101b35"/>
+      <stop offset="0.48" stop-color="#1e2252"/>
+      <stop offset="1" stop-color="#0b2033"/>
+    </linearGradient>
+    <linearGradient id="mint">
+      <stop stop-color="#19b7ae"/>
+      <stop offset="1" stop-color="#68f2cf"/>
+    </linearGradient>
+    <g id="checked">
+      <rect width="24" height="24" rx="7" fill="#58e8cc"/>
+      <path d="m6 12 4 4 8-9" fill="none" stroke="#103048" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <rect id="rail" width="226" height="14" rx="4" fill="#30435e"/>
+  </defs>
+  <rect width="540" height="755" rx="24" fill="url(#night)"/>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#f6f8ff">
+    <!-- The eight inputs match the request in README.md. -->
+    <g transform="translate(40 -4)">
+      <g transform="translate(0 37)" fill="none" stroke="#65eacf" stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+        <path d="M0 15h8l6-13 7 24 5-11h9"/>
+      </g>
+      <text x="50" y="61" font-size="28" font-weight="700">Sample inputs</text>
+      <g font-size="23">
+        <use href="#checked" x="0" y="95"/>
+        <text x="36" y="114">Fever</text>
+        <use href="#checked" x="208" y="95"/>
+        <text x="244" y="114">Cough</text>
+        <use href="#checked" x="0" y="141"/>
+        <text x="36" y="160">Fatigue</text>
+        <rect x="208" y="141" width="24" height="24" rx="7" fill="none" stroke-width="2" stroke="#8392b6"/>
+        <text x="244" y="160" fill="#c0cbe4">Difficulty breathing</text>
+      </g>
+      <path d="M0 198H459" stroke="#434e74"/>
+      <g font-size="21" fill="#b5c5e5">
+        <text x="0" y="233">Age</text>
+        <text x="208" y="233">Blood pressure</text>
+        <text x="0" y="295">Gender</text>
+        <text x="208" y="295">Cholesterol</text>
+      </g>
+      <g font-size="23" font-weight="700">
+        <text x="0" y="260">60</text>
+        <text x="208" y="260">Normal</text>
+        <text x="0" y="322">Female</text>
+        <text x="208" y="322">Normal</text>
+      </g>
+    </g>
+    <path d="M40 365h74m312 0h74" stroke="#8798c8" stroke-width="1.5" opacity=".65"/>
+    <g stroke="#61ead2" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none">
+      <path d="M132 355v20m-8-8 8 8 8-8M408 355v20m-8-8 8 8 8-8"/>
+    </g>
+    <text x="270" y="372" fill="#61ead2" font-size="20" font-weight="700" text-anchor="middle">100-tree random forest</text>
+    <!-- One percentage point corresponds to 2.26 units on each track. -->
+    <g transform="translate(40 398)">
+      <text y="61" font-size="28" font-weight="700">Top five scores</text>
+      <g font-size="23">
+        <text y="116" fill="#69efd3" font-weight="700">Other</text>
+        <text y="166">Osteoporosis</text>
+        <text y="216">Diabetes</text>
+        <text y="266">Bronchitis</text>
+        <text y="316">Hypertension</text>
+      </g>
+      <g transform="translate(157 101)" fill="#9da6ff">
+        <use href="#rail"/><rect width="149.16" height="14" rx="4" fill="url(#mint)"/>
+        <use href="#rail" y="50"/><rect y="50" width="38.42" height="14" rx="4"/>
+        <use href="#rail" y="100"/><rect y="100" width="31.64" height="14" rx="4"/>
+        <use href="#rail" y="150"/><rect y="150" width="2.26" height="14" rx="1"/>
+        <use href="#rail" y="200"/><rect y="200" width="2.26" height="14" rx="1"/>
+      </g>
+      <g text-anchor="end" font-size="22" font-weight="700">
+        <text x="459" y="116" fill="#69efd3">66%</text>
+        <text x="459" y="166">17%</text>
+        <text x="459" y="216">14%</text>
+        <text x="459" y="266">1%</text>
+        <text x="459" y="316">1%</text>
+      </g>
+    </g>
+  </g>
+</svg>

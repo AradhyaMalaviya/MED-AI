@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+  <title id="title">MediCare AI · From an example form to five ranked scores</title>
+  <desc id="desc">Fictional input with age 60, female, fever, cough and fatigue, no breathing difficulty, normal blood pressure and cholesterol. The 100-tree random forest gives Other 66%, Osteoporosis 17%, Diabetes 14%, Bronchitis 1% and Hypertension 1%. This is a software demonstration.</desc>
+  <defs>
+    <linearGradient id="night" x1="0" y1="0" x2="1" y2="0.65">
+      <stop stop-color="#101b35"/>
+      <stop offset="0.48" stop-color="#1e2252"/>
+      <stop offset="1" stop-color="#0b2033"/>
+    </linearGradient>
+    <radialGradient id="aura">
+      <stop stop-color="#6659ed" stop-opacity=".28"/>
+      <stop offset="1" stop-color="#6659ed" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="mint">
+      <stop stop-color="#19b7ae"/>
+      <stop offset="1" stop-color="#68f2cf"/>
+    </linearGradient>
+    <pattern id="grid" width="19" height="19" patternUnits="userSpaceOnUse">
+      <circle cx="2.5" cy="2.5" r="1.15" fill="#b3bff9" opacity=".19"/>
+    </pattern>
+    <g id="checked">
+      <rect width="24" height="24" rx="7" fill="#58e8cc"/>
+      <path d="m6 12 4 4 8-9" fill="none" stroke="#103048" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <rect id="rail" width="226" height="14" rx="4" fill="#30435e"/>
+  </defs>
+  <rect width="1200" height="360" rx="26" fill="url(#night)"/>
+  <ellipse cx="548" cy="157" rx="290" ry="215" fill="url(#aura)"/>
+  <rect x="414" y="20" width="263" height="320" fill="url(#grid)"/>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#f6f8ff">
+    <!-- The eight inputs match the request in README.md. -->
+    <g transform="translate(40 0)">
+      <g transform="translate(0 37)" fill="none" stroke="#65eacf" stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+        <path d="M0 15h8l6-13 7 24 5-11h9"/>
+      </g>
+      <text x="50" y="61" font-size="28" font-weight="700">Sample inputs</text>
+      <g font-size="21">
+        <use href="#checked" x="0" y="95"/>
+        <text x="36" y="114">Fever</text>
+        <use href="#checked" x="156" y="95"/>
+        <text x="192" y="114">Cough</text>
+        <use href="#checked" x="0" y="141"/>
+        <text x="36" y="160">Fatigue</text>
+        <rect x="156" y="141" width="24" height="24" rx="7" fill="none" stroke-width="2" stroke="#8392b6"/>
+        <text x="192" y="160" fill="#c0cbe4">Difficulty breathing</text>
+      </g>
+      <path d="M0 198H365" stroke="#434e74"/>
+      <g font-size="19" fill="#b5c5e5">
+        <text x="0" y="233">Age</text>
+        <text x="156" y="233">Blood pressure</text>
+        <text x="0" y="295">Gender</text>
+        <text x="156" y="295">Cholesterol</text>
+      </g>
+      <g font-size="23" font-weight="700">
+        <text x="0" y="260">60</text>
+        <text x="156" y="260">Normal</text>
+        <text x="0" y="322">Female</text>
+        <text x="156" y="322">Normal</text>
+      </g>
+    </g>
+    <!-- Schematic forest icon. -->
+    <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M425 150h38m-9-9 9 9-9 9m173-9h38m-9-9 9 9-9 9" stroke="#949ff5" stroke-width="3"/>
+      <circle cx="545" cy="150" r="69" fill="#252e63" stroke="#686ed1" stroke-width="1.8"/>
+      <circle cx="545" cy="150" r="78" stroke="#8f97fb" stroke-opacity=".36" stroke-dasharray="2 6"/>
+      <path d="M545 113v19m-24 19v-12q0-7 7-7h34q7 0 7 7v12m-48 0v13m48-13v13m-62 17v-11q0-6 6-6h16q6 0 6 6v11m20 0v-11q0-6 6-6h16q6 0 6 6v11" stroke="#a4b2ff" stroke-width="3"/>
+      <g fill="#adb9fd">
+        <circle cx="521" cy="148" r="6.5"/><circle cx="569" cy="148" r="6.5"/>
+        <circle cx="507" cy="183" r="5.5"/><circle cx="535" cy="183" r="5.5"/>
+        <circle cx="555" cy="183" r="5.5"/><circle cx="583" cy="183" r="5.5"/>
+      </g>
+      <path d="M545 113v19h17q7 0 7 7v25h-8q-6 0-6 6v11" stroke="#5aefd0" stroke-width="3.5"/>
+      <g fill="#66f4d1">
+        <circle cx="545" cy="113" r="8"/><circle cx="569" cy="148" r="6.5"/><circle cx="555" cy="183" r="6.5"/>
+      </g>
+    </g>
+    <g text-anchor="middle">
+      <text x="545" y="265" font-size="23" font-weight="700">Random forest</text>
+      <text x="545" y="292" font-size="19" fill="#c5cffc">100 trees</text>
+    </g>
+    <!-- One percentage point corresponds to 2.26 units on each track. -->
+    <g transform="translate(699 0)">
+      <text y="61" font-size="28" font-weight="700">Top five scores</text>
+      <g font-size="21">
+        <text y="116" fill="#69efd3" font-weight="700">Other</text>
+        <text y="166">Osteoporosis</text>
+        <text y="216">Diabetes</text>
+        <text y="266">Bronchitis</text>
+        <text y="316">Hypertension</text>
+      </g>
+      <g transform="translate(157 101)" fill="#9da6ff">
+        <use href="#rail"/><rect width="149.16" height="14" rx="4" fill="url(#mint)"/>
+        <use href="#rail" y="50"/><rect y="50" width="38.42" height="14" rx="4"/>
+        <use href="#rail" y="100"/><rect y="100" width="31.64" height="14" rx="4"/>
+        <use href="#rail" y="150"/><rect y="150" width="2.26" height="14" rx="1"/>
+        <use href="#rail" y="200"/><rect y="200" width="2.26" height="14" rx="1"/>
+      </g>
+      <g text-anchor="end" font-size="22" font-weight="700">
+        <text x="459" y="116" fill="#69efd3">66%</text>
+        <text x="459" y="166">17%</text>
+        <text x="459" y="216">14%</text>
+        <text x="459" y="266">1%</text>
+        <text x="459" y="316">1%</text>
+      </g>
+    </g>
+  </g>
+</svg>
